@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Reset básico para garantir que o fundo ocupe a tela toda */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  /* Um cinza bem claro para o fundo */
+}
+
+/* O Vite cria um #root por padrão, vamos garantir que ele não atrapalhe o layout */
+#root {
+  width: 100%;
+  margin: 0;
+  text-align: left;
+  /* Remove o centralizado forçado do template */
+}
